@@ -2,6 +2,11 @@
 
 All notable changes to this site. Dates are ET.
 
+## 2026-12-02
+
+### Fixed
+- Removed the dead LiTHOS link from the Memetic Media network footer on the homepage and the 404 page. `https://iamm3ta.github.io/lithos-studio/` returns 404 because the lithos-studio repo is private. No other links or copy changed.
+
 ## 2026-11-23 — staged Gumroad buy buttons
 
 ### Changed
